@@ -158,7 +158,7 @@ a:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:3
   const ct = { timeZone:"America/Chicago" };
   const tFmt = d => new Date(d).toLocaleTimeString("en-US",{...ct,hour:"numeric",minute:"2-digit"});
   const target = new Date(RETURN_AT);
-  $("whenTxt").textContent = target.toLocaleString("en-US",{...ct,weekday:"long",month:"long",day:"numeric",hour:"numeric",minute:"2-digit"}) + " (scheduled)";
+  $("whenTxt").textContent = target.toLocaleString("en-US",{...ct,weekday:"long",month:"long",day:"numeric",hour:"numeric",minute:"2-digit"});
 
   $("trips").innerHTML = TRIPS.map(t => '<p class="day">' + t.title + '</p>' + t.legs.map(l =>
     '<div class="row"><span class="time">' + tFmt(l.dep) + '</span>' +
